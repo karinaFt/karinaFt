@@ -34,7 +34,9 @@ Frontend Developer with commercial experience building web applications, coding 
   -  0–100 scores for fishing, cycling, running, stargazing and more, with the best hours                                                                           
   -  Northern lights forecast                                                                                                                                       
   -  Climate by month, city comparisons and "where to go" ideas                                                                                                     
-  -  Installable PWA in English, Spanish, German and French                                                                                                                                                                                                               
+  -  Installable PWA in English, Spanish, German and French
+
+                                                                                              
   **Built with** Next.js, React, TypeScript, Tailwind CSS, Google Cloud Run and Cloudflare 
   
 ### AI Travel Planner - https://ai-travel-planner-blsx.onrender.com/
