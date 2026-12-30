@@ -1,6 +1,6 @@
 ## Hi, I'm Karina!
 
-Frontend Developer with commercial experience building web applications, coding  since 2019.
+Software Developer with commercial experience building web applications, coding  since 2019.
 
 ## Tech Stack
 
@@ -8,7 +8,6 @@ Frontend Developer with commercial experience building web applications, coding 
 
 ##  About Me
 
-* Frontend Developer specializing in React ecosystem
 * Experience with JavaScript and TypeScript, React, Claude Code AI
 * Building responsive, user-friendly interfaces
 * Experience working in Agile/Scrum teams
